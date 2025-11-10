@@ -1,0 +1,3 @@
+Hello, this is Node.js File System Demo!
+Appending new line to the file.
+cd..
